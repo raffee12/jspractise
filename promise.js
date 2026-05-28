@@ -14,3 +14,5 @@ testPromise
   .catch((x) => {
     console.log(x);
   });
+
+//   Boiling water scanerio; getting meet out of refrigrator;
