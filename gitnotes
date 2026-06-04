@@ -1,0 +1,13 @@
+// Version : git --version;
+
+// Configuration: git config --global user.name / user.email "Rafiza"
+
+// "folder" {"tracked by"} git = repository;
+
+// intialization: git init;
+
+// video that followed to learn git & everything :https://www.youtube.com/watch?v=S7XpTAnSDL4;
+//git add .
+// git commit -m "first commit"
+
+// git push -u origin main
